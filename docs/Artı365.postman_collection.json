@@ -1,0 +1,372 @@
+{
+	"info": {
+		"_postman_id": "85797b7e-fd82-40f4-849d-5b7e750ccfa2",
+		"name": "Artı365",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "28467208",
+		"_collection_link": "https://codiora.postman.co/workspace/Codiora-Workspace~0e67ae10-06d4-4580-850f-86f1ac2d5dca/collection/28467208-85797b7e-fd82-40f4-849d-5b7e750ccfa2?action=share&source=collection_link&creator=28467208"
+	},
+	"item": [
+		{
+			"name": "Jobs",
+			"item": [
+				{
+					"name": "Find By Id",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-api-key",
+								"value": "arti365-basic-auth-api-key",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/jobs/febb9859-5a27-4a2a-8452-c747b7ae2991",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"jobs",
+								"febb9859-5a27-4a2a-8452-c747b7ae2991"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Başarılı \"done\" verisi",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "arti365-basic-auth-api-key",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/api/jobs/febb9859-5a27-4a2a-8452-c747b7ae2991",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"jobs",
+										"febb9859-5a27-4a2a-8452-c747b7ae2991"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 28 Sep 2025 14:04:39 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"success\": true,\n    \"code\": 1010,\n    \"httpStatusCode\": 200,\n    \"message\": \"Başarılı.\",\n    \"data\": {\n        \"id\": \"febb9859-5a27-4a2a-8452-c747b7ae2991\",\n        \"title\": \"test\",\n        \"status\": \"done\",\n        \"createdAt\": \"2025-09-28T14:04:23.648831Z\"\n    }\n}"
+						},
+						{
+							"name": "Başarılı \"failed\" verisi",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "arti365-basic-auth-api-key",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/api/jobs/d28fb09c-3a39-499f-8d9a-b59df294c5be",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"jobs",
+										"d28fb09c-3a39-499f-8d9a-b59df294c5be"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 28 Sep 2025 13:54:54 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								}
+							],
+							"cookie": [
+								{
+									"expires": "Invalid Date",
+									"domain": "",
+									"path": ""
+								}
+							],
+							"body": "{\n    \"success\": true,\n    \"code\": 1010,\n    \"httpStatusCode\": 200,\n    \"message\": \"Başarılı.\",\n    \"data\": {\n        \"id\": \"d28fb09c-3a39-499f-8d9a-b59df294c5be\",\n        \"title\": \"test\",\n        \"status\": \"failed\",\n        \"createdAt\": \"2025-09-28T13:42:16.6400724Z\"\n    }\n}"
+						},
+						{
+							"name": "Bozuk Guid 404",
+							"originalRequest": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "arti365-basic-auth-api-key",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/api/jobs/febb9859-5a27",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"jobs",
+										"febb9859-5a27"
+									]
+								}
+							},
+							"status": "Not Found",
+							"code": 404,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Length",
+									"value": "0"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 28 Sep 2025 14:05:29 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								}
+							],
+							"cookie": [],
+							"body": null
+						}
+					]
+				},
+				{
+					"name": "Create",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-api-key",
+								"value": "arti365-basic-auth-api-key",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"title\": \"Test Postman\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/jobs",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"jobs"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "Validasyon",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "arti365-basic-auth-api-key",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"title\": \"\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/api/jobs",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"jobs"
+									]
+								}
+							},
+							"status": "Bad Request",
+							"code": 400,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json; charset=utf-8"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 28 Sep 2025 14:09:54 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"success\": false,\n    \"code\": 0,\n    \"httpStatusCode\": 400,\n    \"message\": \"İş başlığı alanı zorunludur.\",\n    \"data\": null\n}"
+						},
+						{
+							"name": "New Request",
+							"originalRequest": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "arti365-basic-auth-api-key",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"title\": \"Test Postman\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/api/jobs",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"api",
+										"jobs"
+									]
+								}
+							},
+							"status": "Accepted",
+							"code": 202,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "application/json",
+									"name": "Content-Type",
+									"description": "",
+									"type": "text"
+								},
+								{
+									"key": "Date",
+									"value": "Sun, 28 Sep 2025 14:31:00 GMT"
+								},
+								{
+									"key": "Server",
+									"value": "Kestrel"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								}
+							],
+							"cookie": [
+								{
+									"expires": "Invalid Date",
+									"domain": "",
+									"path": ""
+								}
+							],
+							"body": "{\n    \"success\": true,\n    \"code\": 1000,\n    \"httpStatusCode\": 202,\n    \"message\": \"Başarılı.\",\n    \"data\": {\n        \"jobId\": \"1120ba77-d8f5-45af-9e40-a0448c3a4613\"\n    }\n}"
+						}
+					]
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "",
+			"type": "string"
+		}
+	]
+}
